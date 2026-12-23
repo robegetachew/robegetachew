@@ -25,8 +25,8 @@ I'm a **Software Engineering Supervisor & Senior Software Developer** at the Eth
 
 I build scalable, user-centered software, with experience in frontend architecture, full-stack development, digital public services, healthcare platforms, biometric integration and applied AI.
 
-<details>
-<summary><b>👉 Click to see me as code</b></summary>
+<details open>
+<summary><b>Me as code</b></summary>
 
 ```typescript
 const robe = {
@@ -53,13 +53,45 @@ const robe = {
 
 ## 🚀 What I Build
 
-| Area | Expertise |
-| :--- | :--- |
-| Digital Public Services | Civil registration, immigration and transportation |
-| Healthcare Technology | Telemedicine and hospital management platforms |
-| Frontend Engineering | Scalable architecture, design systems and reusable components |
-| Full-Stack Engineering | REST APIs, authentication and database integration |
-| Applied AI | OCR, document validation and biometric workflows |
+<details open>
+<summary><b>🏛️ Digital Public Services</b></summary>
+<br/>
+
+Civil registration, immigration and transportation.
+
+</details>
+
+<details open>
+<summary><b>🏥 Healthcare Technology</b></summary>
+<br/>
+
+Telemedicine and hospital management platforms.
+
+</details>
+
+<details open>
+<summary><b>🎨 Frontend Engineering</b></summary>
+<br/>
+
+Scalable architecture, design systems and reusable components.
+
+</details>
+
+<details open>
+<summary><b>⚙️ Full-Stack Engineering</b></summary>
+<br/>
+
+REST APIs, authentication and database integration.
+
+</details>
+
+<details open>
+<summary><b>🤖 Applied AI</b></summary>
+<br/>
+
+OCR, document validation and biometric workflows.
+
+</details>
 
 <a name="stack"></a>
 
@@ -70,28 +102,36 @@ const robe = {
 <details open>
 <summary><b>Languages</b></summary>
 <br/>
-<img alt="TypeScript, JavaScript, Python, C++, HTML, CSS, Sass, Markdown" src="https://skillicons.dev/icons?i=ts,js,py,cpp,html,css,sass,md&theme=dark" />
+<img alt="Languages" src="https://skillicons.dev/icons?i=ts,js,py,cpp,html,css,sass,md&theme=dark" />
+<br/>
+<sub>TypeScript · JavaScript · Python · C++ · HTML · CSS · Sass · Markdown</sub>
 </details>
 
 <details open>
 <summary><b>Frontend & UI Engineering</b></summary>
 <br/>
-<img alt="React, Next.js, Redux, Tailwind CSS, Material UI, Bootstrap, Vite, Figma" src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,materialui,bootstrap,vite,figma&theme=dark" />
+<img alt="Frontend and UI engineering" src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,materialui,bootstrap,vite,figma&theme=dark" />
+<br/>
+<sub>React · Next.js · Redux · Tailwind CSS · Material UI · Bootstrap · Vite · Figma</sub>
 </details>
 
-<details>
+<details open>
 <summary><b>Backend & Databases</b></summary>
 <br/>
-<img alt="Node.js, NestJS, Express, PostgreSQL, MongoDB, MySQL" src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mongodb,mysql&theme=dark" />
+<img alt="Backend and databases" src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mongodb,mysql&theme=dark" />
+<br/>
+<sub>Node.js · NestJS · Express · PostgreSQL · MongoDB · MySQL</sub>
 </details>
 
-<details>
+<details open>
 <summary><b>Development & DevOps</b></summary>
 <br/>
-<img alt="Git, GitHub, GitLab, Docker, Postman, VS Code" src="https://skillicons.dev/icons?i=git,github,gitlab,docker,postman,vscode&theme=dark" />
+<img alt="Development and DevOps" src="https://skillicons.dev/icons?i=git,github,gitlab,docker,postman,vscode&theme=dark" />
+<br/>
+<sub>Git · GitHub · GitLab · Docker · Postman · VS Code</sub>
 </details>
 
-<details>
+<details open>
 <summary><b>More tools I use</b></summary>
 <br/>
 
@@ -111,6 +151,7 @@ const robe = {
 
 ## 🌍 Beyond the Code
 
+- 🏆 **Power of Africa (POA) Award Winner — 2026**
 - 🇲🇽 **FIRST Global Challenge 2018** — Robotics Competitor, Mexico City.
 - 🇦🇪 **FIRST Global Challenge 2019** — Volunteer, Dubai.
 - 🇰🇷 **FIRST Global Challenge 2026** — Technical Volunteer, Flying Squad, Incheon.
@@ -132,7 +173,7 @@ const robe = {
 </a>
 </details>
 
-<details>
+<details open>
 <summary><b>Streak</b></summary>
 <br/>
 <a href="https://github.com/robegetachew">
@@ -140,7 +181,7 @@ const robe = {
 </a>
 </details>
 
-<details>
+<details open>
 <summary><b>🧩 Problem solving (LeetCode)</b></summary>
 <br/>
 <a href="https://leetcode.com/u/robegetachew/">
