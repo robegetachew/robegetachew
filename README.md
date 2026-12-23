@@ -1,85 +1,124 @@
+
 <div align="center">
 
-# 👋 Hi, I'm Robe Getachew
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:181B35,50:5443A8,100:8B5CF6&height=220&section=header&text=Robe%20Getachew&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineering%20%7C%20AI%20%7C%20Robotics&descAlignY=62&descSize=17" />
 
-**Software Developer · Full-Stack Engineer · AI & Robotics**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1500&color=8B5CF6&center=true&vCenter=true&width=650&lines=Senior+Software+Developer;Software+Engineering+Supervisor;Full-Stack+Engineer;AI+%26+Robotics+Enthusiast;Building+technology+that+matters." />
 
-*Building things that matter — from web apps to robots.*
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robe-getachew-005496192/)
+[![Email](https://img.shields.io/badge/Email-5443A8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:robegetachew12@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-181B35?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/robegetachew/)
+![Profile Views](https://komarev.com/ghpvc/?username=robegetachew&color=8b5cf6&style=for-the-badge)
 
----
+📍 Addis Ababa, Ethiopia
 
 </div>
 
-## 🌍 About Me
+## 👩‍💻 About Me
 
-- 💼 **Software Developer** at Ethiopian Artificial Intelligence Institute  
-- 🤖 FIRST Global Robotics **Alumni** (Mexico 2018) · **Mentor** (Dubai 2019)  
-- 💡 TME Education **Ambassador** · 👩‍💻 Women in Tech Advocate  
-- ⚡ Into **AI, Robotics, Motion UI & Full-Stack Engineering**
+I'm a **Software Engineering Supervisor & Senior Software Developer** at the Ethiopian Artificial Intelligence Institute (EAII).
 
----
+I build scalable, user-centered software, with experience in frontend architecture, full-stack development, digital public services, healthcare platforms, biometric integration and applied AI.
 
-## 🛠 Tech Stack
+```typescript
+const robe = {
+  role: "Senior Software Developer & Engineering Supervisor",
+  location: "Addis Ababa, Ethiopia",
+  focus: [
+    "Frontend Architecture",
+    "Full-Stack Engineering",
+    "Applied AI"
+  ],
+  passions: [
+    "Robotics",
+    "Motion UI",
+    "STEM Education",
+    "Developer Tools"
+  ],
+  mission: "Build technology that makes everyday life better."
+};
+```
+
+## 🚀 What I Build
+
+| Area | Expertise |
+| :--- | :--- |
+| Digital Public Services | Civil registration, immigration and transportation |
+| Healthcare Technology | Telemedicine and hospital management platforms |
+| Frontend Engineering | Scalable architecture, design systems and reusable components |
+| Full-Stack Engineering | REST APIs, authentication and database integration |
+| Applied AI | OCR, document validation and biometric workflows |
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
-**Languages**  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+### Languages
 
-**Frontend**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+<img src="https://skillicons.dev/icons?i=ts,js,py,cpp,html,css,sass,md&theme=dark" />
 
-**Tools & Frameworks**  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+### Frontend & UI Engineering
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,materialui,bootstrap,vite,figma&theme=dark" />
+
+### Backend & Databases
+
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mongodb,mysql&theme=dark" />
+
+### Development & DevOps
+
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,postman,vscode&theme=dark" />
+
+<br/><br/>
+
+![RTK Query](https://img.shields.io/badge/RTK_Query-764ABC?style=flat-square&logo=redux&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-18181B?style=flat-square&logo=shadcnui&logoColor=white)
+![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=gsap&logoColor=black)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![GitLab CI/CD](https://img.shields.io/badge/GitLab_CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
 
 </div>
 
----
+## 🌍 Beyond the Code
 
-## ⚙️ GitHub Analytics
+- 🇲🇽 **FIRST Global Challenge 2018** — Robotics Competitor, Mexico City.
+- 🇦🇪 **FIRST Global Challenge 2019** — Volunteer, Dubai.
+- 🇰🇷 **FIRST Global Challenge 2026** — Technical Volunteer, Flying Squad, Incheon.
+- 💡 **TME Education Ambassador** — Ethiopia, since 2018.
+- 🎓 **Power Learn Project** — Full-Stack Software Development Graduate, 2026.
+- 👩‍🎓 **BSc Computer Science & Engineering** — Adama Science and Technology University.
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=robegetachew&bg_color=0d1117&color=6C63FF&line=6C63FF&point=FFFFFF&area=true&hide_border=true" width="90%" alt="Contribution graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=robegetachew&bg_color=0d1117&color=c4b5fd&line=8b5cf6&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=robegetachew&theme=radical&hide_border=true&background=0d1117&ring=6C63FF&fire=6C63FF&currStreakLabel=6C63FF" width="70%" alt="GitHub streak" />
+<img width="88%" src="https://streak-stats.demolab.com?user=robegetachew&theme=transparent&hide_border=true&ring=8B5CF6&fire=8B5CF6&currStreakLabel=8B5CF6&sideLabels=8B5CF6&dates=888888" />
 
 </div>
 
----
-
-## 🧩 Leetcode
+## 🧩 Problem Solving
 
 <div align="center">
 
-[![Leetcode Stats + Heatmap](https://leetcard.jacoblin.cool/robegetachew?ext=heatmap&theme=dark&border=0&radius=8)](https://leetcode.com/u/robegetachew/)
+<a href="https://leetcode.com/u/robegetachew/">
+  <img width="85%" src="https://leetcard.jacoblin.cool/robegetachew?ext=heatmap&theme=dark&border=0&radius=10" />
+</a>
 
 </div>
 
----
-
-## 📬 Contact
-
 <div align="center">
 
-📧 **robegetachew12@gmail.com** · 📱 **+251 945 821 000** · [**LinkedIn**](https://www.linkedin.com/in/robe-getachew-005496192/)
+## Let's Build Something Meaningful.
 
-<img src="https://komarev.com/ghpvc/?username=robegetachew&style=for-the-badge&color=6C63FF" />
+Open to collaborating on full-stack engineering, applied AI, robotics, and technology for social impact.
+
+[![LinkedIn](https://img.shields.io/badge/Let's_Connect-5443A8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robe-getachew-005496192/)
+[![Email](https://img.shields.io/badge/Get_in_Touch-181B35?style=for-the-badge&logo=gmail&logoColor=white)](mailto:robegetachew12@gmail.com)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:181B35,50:5443A8,100:8B5CF6&height=100&section=footer" />
 
 </div>
