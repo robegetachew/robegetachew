@@ -1,44 +1,168 @@
-# Robe Getachew
+<a name="top"></a>
 
-**Software Engineering Supervisor & Senior Software Developer**<br>
-Ethiopian Artificial Intelligence Institute (EAII) · Addis Ababa, Ethiopia
+<div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/robe-getachew-005496192/) · [Email](mailto:robegetachew12@gmail.com) · [LeetCode](https://leetcode.com/u/robegetachew/)
+<img width="100%" alt="Robe Getachew — Software Engineering, AI, Robotics" src="https://capsule-render.vercel.app/api?type=waving&color=0:181B35,50:5443A8,100:8B5CF6&height=220&section=header&text=Robe%20Getachew&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineering%20%7C%20AI%20%7C%20Robotics&descAlignY=62&descSize=17" />
 
----
+<img alt="Senior Software Developer, Software Engineering Supervisor, Full-Stack Engineer, AI and Robotics Enthusiast" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1500&color=8B5CF6&center=true&vCenter=true&width=650&lines=Senior+Software+Developer;Software+Engineering+Supervisor;Full-Stack+Engineer;AI+%26+Robotics+Enthusiast;Building+technology+that+matters." />
 
-I supervise engineering work and build production software for digital public services and healthcare. My focus is frontend architecture and full-stack delivery, with applied AI for OCR, document validation and biometric workflows.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robe-getachew-005496192/)
+[![Email](https://img.shields.io/badge/Email-5443A8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:robegetachew12@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-181B35?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/robegetachew/)
+![Profile Views](https://komarev.com/ghpvc/?username=robegetachew&color=8b5cf6&style=for-the-badge)
 
-## Areas of Work
+📍 Addis Ababa, Ethiopia
 
-| Area | Experience |
+**[About](#about) &nbsp;•&nbsp; [What I Build](#build) &nbsp;•&nbsp; [Tech Stack](#stack) &nbsp;•&nbsp; [Beyond the Code](#beyond) &nbsp;•&nbsp; [Analytics](#analytics) &nbsp;•&nbsp; [Contact](#contact)**
+
+</div>
+
+<a name="about"></a>
+
+## 👩‍💻 About Me
+
+I'm a **Software Engineering Supervisor & Senior Software Developer** at the Ethiopian Artificial Intelligence Institute (EAII).
+
+I build scalable, user-centered software, with experience in frontend architecture, full-stack development, digital public services, healthcare platforms, biometric integration and applied AI.
+
+<details>
+<summary><b>👉 Click to see me as code</b></summary>
+
+```typescript
+const robe = {
+  role: "Senior Software Developer & Engineering Supervisor",
+  location: "Addis Ababa, Ethiopia",
+  focus: [
+    "Frontend Architecture",
+    "Full-Stack Engineering",
+    "Applied AI"
+  ],
+  passions: [
+    "Robotics",
+    "Motion UI",
+    "STEM Education",
+    "Developer Tools"
+  ],
+  mission: "Build technology that makes everyday life better."
+};
+```
+
+</details>
+
+<a name="build"></a>
+
+## 🚀 What I Build
+
+| Area | Expertise |
 | :--- | :--- |
-| Digital public services | Civil registration, immigration and transportation systems |
-| Healthcare technology | Telemedicine and hospital management platforms |
-| Frontend engineering | Scalable architecture, design systems and reusable components |
-| Full-stack engineering | REST APIs, authentication and database integration |
+| Digital Public Services | Civil registration, immigration and transportation |
+| Healthcare Technology | Telemedicine and hospital management platforms |
+| Frontend Engineering | Scalable architecture, design systems and reusable components |
+| Full-Stack Engineering | REST APIs, authentication and database integration |
 | Applied AI | OCR, document validation and biometric workflows |
 
-## Technical Skills
+<a name="stack"></a>
 
-| | |
-| :--- | :--- |
-| **Languages** | TypeScript, JavaScript, Python |
-| **Frontend** | React, Next.js, Redux Toolkit, RTK Query, TanStack Query, Tailwind CSS, shadcn/ui, GSAP |
-| **Backend** | Node.js, NestJS, PostgreSQL, REST APIs, Keycloak |
-| **Tooling** | Git, GitLab CI/CD, Docker, Playwright, Figma |
+## 🛠️ Tech Stack
 
-## Education
+<div align="center">
 
-- **BSc, Computer Science & Engineering**, Adama Science and Technology University
-- **Full-Stack Software Development**, Power Learn Project (2026)
+<details open>
+<summary><b>Languages</b></summary>
+<br/>
+<img alt="TypeScript, JavaScript, Python, C++, HTML, CSS, Sass, Markdown" src="https://skillicons.dev/icons?i=ts,js,py,cpp,html,css,sass,md&theme=dark" />
+</details>
 
-## Community
+<details open>
+<summary><b>Frontend & UI Engineering</b></summary>
+<br/>
+<img alt="React, Next.js, Redux, Tailwind CSS, Material UI, Bootstrap, Vite, Figma" src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,materialui,bootstrap,vite,figma&theme=dark" />
+</details>
 
-- **FIRST Global Challenge**: Technical Volunteer, Flying Squad, Incheon (2026) · Volunteer, Dubai (2019) · Robotics Competitor, Mexico City (2018)
-- **TME Education Ambassador**, Ethiopia (since 2018)
+<details>
+<summary><b>Backend & Databases</b></summary>
+<br/>
+<img alt="Node.js, NestJS, Express, PostgreSQL, MongoDB, MySQL" src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mongodb,mysql&theme=dark" />
+</details>
 
-## Contact
+<details>
+<summary><b>Development & DevOps</b></summary>
+<br/>
+<img alt="Git, GitHub, GitLab, Docker, Postman, VS Code" src="https://skillicons.dev/icons?i=git,github,gitlab,docker,postman,vscode&theme=dark" />
+</details>
 
-Open to collaboration on full-stack engineering, applied AI and technology for social impact.
-[LinkedIn](https://www.linkedin.com/in/robe-getachew-005496192/) · [robegetachew12@gmail.com](mailto:robegetachew12@gmail.com)
+<details>
+<summary><b>More tools I use</b></summary>
+<br/>
+
+![RTK Query](https://img.shields.io/badge/RTK_Query-764ABC?style=flat-square&logo=redux&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-18181B?style=flat-square&logo=shadcnui&logoColor=white)
+![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=gsap&logoColor=black)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![GitLab CI/CD](https://img.shields.io/badge/GitLab_CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+
+</details>
+
+</div>
+
+<a name="beyond"></a>
+
+## 🌍 Beyond the Code
+
+- 🇲🇽 **FIRST Global Challenge 2018** — Robotics Competitor, Mexico City.
+- 🇦🇪 **FIRST Global Challenge 2019** — Volunteer, Dubai.
+- 🇰🇷 **FIRST Global Challenge 2026** — Technical Volunteer, Flying Squad, Incheon.
+- 💡 **TME Education Ambassador** — Ethiopia, since 2018.
+- 🎓 **Power Learn Project** — Full-Stack Software Development Graduate, 2026.
+- 👩‍🎓 **BSc Computer Science & Engineering** — Adama Science and Technology University.
+
+<a name="analytics"></a>
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<details open>
+<summary><b>Contribution activity</b></summary>
+<br/>
+<a href="https://github.com/robegetachew">
+  <img width="100%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=robegetachew&bg_color=0d1117&color=c4b5fd&line=8b5cf6&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+</a>
+</details>
+
+<details>
+<summary><b>Streak</b></summary>
+<br/>
+<a href="https://github.com/robegetachew">
+  <img width="88%" alt="GitHub streak stats" src="https://streak-stats.demolab.com?user=robegetachew&theme=transparent&hide_border=true&ring=8B5CF6&fire=8B5CF6&currStreakLabel=8B5CF6&sideLabels=8B5CF6&dates=888888" />
+</a>
+</details>
+
+<details>
+<summary><b>🧩 Problem solving (LeetCode)</b></summary>
+<br/>
+<a href="https://leetcode.com/u/robegetachew/">
+  <img width="85%" alt="LeetCode stats and heatmap" src="https://leetcard.jacoblin.cool/robegetachew?ext=heatmap&theme=dark&border=0&radius=10" />
+</a>
+</details>
+
+</div>
+
+<a name="contact"></a>
+
+<div align="center">
+
+## Let's Build Something Meaningful.
+
+Open to collaborating on full-stack engineering, applied AI, robotics and technology for social impact.
+
+[![LinkedIn](https://img.shields.io/badge/Let's_Connect-5443A8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robe-getachew-005496192/)
+[![Email](https://img.shields.io/badge/Get_in_Touch-181B35?style=for-the-badge&logo=gmail&logoColor=white)](mailto:robegetachew12@gmail.com)
+
+**[⬆ Back to top](#top)**
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:181B35,50:5443A8,100:8B5CF6&height=100&section=footer" />
+
+</div>
