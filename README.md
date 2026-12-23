@@ -13,7 +13,7 @@
 
 📍 Addis Ababa, Ethiopia
 
-**[About](#about) &nbsp;•&nbsp; [What I Build](#build) &nbsp;•&nbsp; [Tech Stack](#stack) &nbsp;•&nbsp; [Beyond the Code](#beyond) &nbsp;•&nbsp; [Analytics](#analytics) &nbsp;•&nbsp; [Contact](#contact)**
+**[About](#about) &nbsp;•&nbsp; [Participated On](#build) &nbsp;•&nbsp; [Tech Stack](#stack) &nbsp;•&nbsp; [Beyond the Code](#beyond) &nbsp;•&nbsp; [Analytics](#analytics) &nbsp;•&nbsp; [Contact](#contact)**
 
 </div>
 
@@ -70,6 +70,22 @@ Telemedicine and hospital management platforms.
 </details>
 
 <details open>
+<summary><b>📚 E-Learning</b></summary>
+<br/>
+
+E-learning platform for online courses and learning management.
+
+</details>
+
+<details open>
+<summary><b>🔐 Biometric Systems</b></summary>
+<br/>
+
+Automated Biometric Identification System (ABIS), fingerprint, facial and iris recognition integration.
+
+</details>
+
+<details open>
 <summary><b>🎨 Frontend Engineering</b></summary>
 <br/>
 
@@ -89,7 +105,7 @@ REST APIs, authentication and database integration.
 <summary><b>🤖 Applied AI</b></summary>
 <br/>
 
-OCR, document validation and biometric workflows.
+OCR and document validation.
 
 </details>
 
