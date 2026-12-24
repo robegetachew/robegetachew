@@ -215,7 +215,7 @@ OCR and document validation.
 
 Open to collaborating on full-stack engineering, applied AI, robotics and technology for social impact.
 
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect-5443A8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robe-getachew-005496192/)
+[![LinkedIn](https://img.shields.io/badge/Let's_Connect-5443A8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robe-g-005496192/)
 [![Email](https://img.shields.io/badge/Get_in_Touch-181B35?style=for-the-badge&logo=gmail&logoColor=white)](mailto:robegetachew12@gmail.com)
 
 **[⬆ Back to top](#top)**
