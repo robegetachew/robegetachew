@@ -6,7 +6,7 @@
 
 <img alt="Senior Software Developer, Software Engineering Supervisor, Full-Stack Engineer, AI and Robotics Enthusiast" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1500&color=8B5CF6&center=true&vCenter=true&width=650&lines=Senior+Software+Developer;Software+Engineering+Supervisor;Full-Stack+Engineer;AI+%26+Robotics+Enthusiast;Building+technology+that+matters." />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robe-getachew-005496192/(https://www.linkedin.com/in/robe-g-005496192/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robe-g-005496192/)
 [![Email](https://img.shields.io/badge/Email-5443A8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:robegetachew12@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-181B35?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/robegetachew/)
 ![Profile Views](https://komarev.com/ghpvc/?username=robegetachew&color=8b5cf6&style=for-the-badge)
